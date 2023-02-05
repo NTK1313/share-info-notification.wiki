@@ -4,6 +4,12 @@
 
 `C:\Users\nnsks\github_local\python_notification`
 
+ローカル最新化
+
+CMDでコマンド実行
+`git pull master master`
+![スクリーンショット 2023-02-05 185450](https://user-images.githubusercontent.com/38352784/216812528-215f8c29-fdbd-4dc6-a115-571c13238fd6.png)
+
 ## Pythonテストの実施方法
 
 1. 以下のテスト実行用ファイルにソースを書き込みテスト実施する。
@@ -24,6 +30,8 @@
 ## Herokuとの連携
 
 GitHubはHerokuと連携しておりpushされるとHerokuにも自動的にDeployされる。
+
+**⇒Herokuは無料枠利用ができなくなったので利用終了。**
 
 https://dashboard.heroku.com/apps
 ***
