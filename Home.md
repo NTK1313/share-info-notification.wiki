@@ -36,3 +36,7 @@ GitHubはHerokuと連携しておりpushされるとHerokuにも自動的にDepl
 https://dashboard.heroku.com/apps
 ***
 
+## 色々まとめ
+
+
+[グラフの日本語表記文字化け](https://github.com/NTK1313/LINE-notification/wiki/%E3%82%B0%E3%83%A9%E3%83%95%E3%81%AE%E6%97%A5%E6%9C%AC%E8%AA%9E%E8%A1%A8%E8%A8%98%E6%96%87%E5%AD%97%E5%8C%96%E3%81%91)
