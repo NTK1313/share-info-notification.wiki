@@ -23,6 +23,22 @@
 
 `forever stop server.js`
 
+## Tips
+
+**Javascriptデバッグ方法**
+
+Vscodeにて対象ソースにブレークポイントを貼り、以下を押下
+
+![debug](https://user-images.githubusercontent.com/38352784/222967217-8d9a5372-6176-497e-8a9d-298d34877f47.png)
+
+**ブラウザ上でデバッグ実行（HTML、Javascriptどちらも確認可能）**
+
+ブラウザで「F12」を押下して開発者画面を起動する。
+
+以下のようにブレークポイントを貼り画面を押下してイベントを実行する。
+
+![debug_2](https://user-images.githubusercontent.com/38352784/222967483-ab7f3a62-1c8e-41d3-9a29-c26532379616.png)
+
 ## 参考URL
 
 foreverコマンドについて
