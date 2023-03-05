@@ -44,3 +44,11 @@ Vscodeにて対象ソースにブレークポイントを貼り、以下を押�
 foreverコマンドについて
 
 https://www.sejuku.net/blog/81363
+
+APIサーバの作り方
+
+https://qiita.com/ngmr_mo/items/73cc7160d002a4989416
+
+CORSエラーについて【初心者用】
+
+https://qiita.com/rahydyn/items/e9ed2480e0e649313c04
