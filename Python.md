@@ -39,4 +39,4 @@ https://dashboard.heroku.com/apps
 ## 色々まとめ
 
 
-[グラフの日本語表記文字化け](https://github.com/NTK1313/LINE-notification/wiki/%E3%82%B0%E3%83%A9%E3%83%95%E3%81%AE%E6%97%A5%E6%9C%AC%E8%AA%9E%E8%A1%A8%E8%A8%98%E6%96%87%E5%AD%97%E5%8C%96%E3%81%91)
+[グラフの日本語表記文字化け](https://github.com/NTK1313/share-info-notification/wiki/%E8%AB%B8%E3%80%85%E8%AA%BF%E6%9F%BB%E5%86%85%E5%AE%B9#pythongit%E4%B8%8A%E3%81%A7python%E5%AE%9F%E8%A1%8C%E3%81%97%E3%81%9F%E9%9A%9B%E3%81%AB%E3%82%B0%E3%83%A9%E3%83%95%E3%81%AE%E6%97%A5%E6%9C%AC%E8%AA%9E%E3%81%8C%E6%96%87%E5%AD%97%E5%8C%96%E3%81%91%E3%81%99%E3%82%8B)
