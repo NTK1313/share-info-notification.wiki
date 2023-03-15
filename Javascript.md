@@ -23,6 +23,10 @@
 
 `forever stop server.js`
 
+VSCodeからサーバ起動
+
+![サーバ起動](https://user-images.githubusercontent.com/38352784/225250948-ab7175f3-3235-414e-be74-628819ae3ef9.png)
+
 ## Tips
 
 **Javascriptデバッグ方法**
